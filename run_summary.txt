@@ -1,0 +1,11 @@
+Input records: 16
+Clean records: 10
+Records removed: 6
+
+Category-wise totals:
+     category  amount
+     Shopping  1798.0
+         Food   740.0
+    Utilities   650.0
+Entertainment   300.0
+    Transport   125.0

@@ -1,0 +1,11 @@
+date,category,amount,description
+2026-01-02,Food,250.0,Lunch
+2026-01-03,Transport,80.0,Bus fare
+2026-01-04,Shopping,1299.0,Headphones
+2026-01-05,Food,180.0,Breakfast
+2026-01-06,Utilities,650.0,Electricity share
+2026-01-09,Transport,45.0,Auto
+2026-01-10,Food,90.0,Snacks - category has spaces
+2026-01-11,Entertainment,300.0,Movie
+2026-01-12,Shopping,499.0,Books
+2026-01-15,Food,220.0,Dinner
